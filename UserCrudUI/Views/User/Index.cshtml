@@ -1,0 +1,41 @@
+@model List<UserCrudUI.Models.UserModel>
+
+<h2>Kullanıcı Listesi</h2>
+
+<a href="/User/Create">Yeni Kullanıcı</a>
+
+<br />
+<br />
+
+<table border="1" cellpadding="10">
+
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Username</th>
+            <th>Email</th>
+            <th>Aktif</th>
+            <th>İşlem</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.Id</td>
+                <td>@user.Username</td>
+                <td>@user.Email</td>
+                <td>@user.IsActive</td>
+
+                <td>
+                    <a href="/User/Edit/@user.Id">Düzenle</a> |
+                    <a href="/User/Delete/@user.Id">Sil</a>
+                </td>
+            </tr>
+        }
+
+    </tbody>
+
+</table>

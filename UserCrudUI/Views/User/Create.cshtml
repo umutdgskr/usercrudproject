@@ -1,0 +1,34 @@
+@model UserCrudUI.Models.CreateUserModel
+
+<h2>Yeni Kullanıcı Oluştur</h2>
+
+<form method="post">
+
+    <div>
+        <label>Username</label>
+        <input type="text" name="Username" />
+    </div>
+
+    <br>
+
+    <div>
+        <label>Email</label>
+        <input type="text" name="Email" />
+    </div>
+
+    <br>
+
+    <div>
+        <label>Password</label>
+        <input type="password" name="Password" />
+    </div>
+
+    <br>
+
+    <button type="submit">Kaydet</button>
+
+</form>
+
+<br>
+
+<a href="/User">Listeye dön</a>
